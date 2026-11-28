@@ -269,6 +269,7 @@ export function HomeScreen() {
       <p className="mt-10 text-center text-[11px] uppercase tracking-[0.04em] text-subtle">
         Load both sides. Count the bar.
       </p>
+      <a href="/about.html" className="mt-3 block text-center text-xs text-muted underline">About BAR MATH</a>
     </div>
   );
 }
