@@ -1,0 +1,17 @@
+# BAR MATH
+
+> Barbell plate-loading practice game from Efficiency Strength Training, LLC. Athletes, coaches, and beginners practice loading a bar, reading the plates, and calling the total.
+
+Web: https://bar-math.vercel.app
+App Store name: BAR MATH: Plate Trainer. Id 6813287222.
+US listing: Free. No subscription is required. Core training works without an account.
+Operator: Efficiency Strength Training, LLC
+Privacy: https://bar-math.vercel.app/privacy (effective September 17, 2026)
+Contact on that page: bryan.jones@efficiencystrengthtraining.com, (315) 663-8839
+No support@ address was found.
+
+Not this product: Bar Method memberships; BarMath: Beverage Costing (Proof Apps LLC); BarMath: Plate Calculator on Google Play.
+
+Do not state a web price (https://bar-math.vercel.app/pricing was 404 on 2026-12-09; homepage price not visible), an in-app price (not visible), a support@ address, version 1.0 as current (US store lists 1.1.1, Nov 29; 1.0 is Sep 22), or a 5.0 from one rating as a quality score.
+
+Practice: load to a target, read plates and call the total, speed rounds, common combinations, pounds and kilograms, unit conversions, muscles and bones. Local progress stays on the device unless a leaderboard score is submitted.
