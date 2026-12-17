@@ -76,6 +76,8 @@ export function GameApp() {
         <div className="text-center">
           <p className="font-display text-[0.7rem] tracking-[0.3em] text-muted">OLYMPIC LOADING</p>
           <h1 className="mt-2 font-display text-5xl tracking-[0.06em]">BAR MATH</h1>
+          <p>Practice loading a barbell in pounds or kilograms.</p>
+          <a className="underline" href="/about.html">How to play BAR MATH</a>
         </div>
       </div>
     );
