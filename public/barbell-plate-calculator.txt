@@ -1,0 +1,18 @@
+# Barbell plate calculator | BAR MATH
+
+Enter the target weight and the weight of your empty bar. Get the plates for each side in pounds or kilograms.
+
+For 185 lb on a 45 lb bar, subtract 45 and divide by two. Each side takes 70 lb, or a 45 and a 25.
+
+The calculator assumes matching pairs and unlimited plates. Pounds use 45, 35, 25, 10, 5 and 2.5. Kilograms use 25, 20, 15, 10, 5, 2.5 and 1.25. Include collars in the bar weight if you count them.
+
+## Inputs
+
+- Units (lb, kg)
+- Target weight (1 to 1500, step 0.25)
+- Bar weight (1 to 150, step 0.25)
+
+In browsers with WebMCP, bar_math_worksheet uses the supplied fields in order, named field1, field2 and so on. It returns text without reading accounts or sending requests.
+
+- [Barbell plate calculator](https://bar-math.vercel.app/barbell-plate-calculator.html)
+- [Practice plate math](https://bar-math.vercel.app/)

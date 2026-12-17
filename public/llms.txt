@@ -1,0 +1,16 @@
+# BAR MATH
+
+> Figure out which plates to load. Practice barbell math in pounds or kilos. Use the iPhone calculator between sets.
+
+## How do I load 185 lb on a 45 lb bar?
+
+Subtract the 45 lb bar from 185 lb. Divide the remaining 140 lb by two. Each side takes 70 lb, or one 45 lb plate and one 25 lb plate.
+
+## Public links
+
+- [BAR MATH](https://bar-math.vercel.app/)
+- [How to play](https://bar-math.vercel.app/about.html)
+- [App Store](https://apps.apple.com/us/app/bar-math-plate-trainer/id6813287222)
+- [Barbell plate calculator](https://bar-math.vercel.app/barbell-plate-calculator.html)
+- [Text version](https://bar-math.vercel.app/barbell-plate-calculator.txt)
+- [Product record](https://bar-math.vercel.app/product.json)
